@@ -1,8 +1,6 @@
-# 博客评论自动填充（Edge 分支 · Microsoft Edge 扩展）
+# 博客评论自动填充（Edge 版）
 
-> 当前分支为 `edge`，专门维护 Microsoft Edge 版本；通用主干在 `main`，Firefox 适配在 `firefox`。
-
-在博客文章页的评论表单里，自动填入**昵称、邮箱、网址**。空白字段才填，已有内容不覆盖。本分支面向 Microsoft Edge（MV3）。
+在博客文章页的评论表单里，自动填入**昵称、邮箱、网址**。空白字段才填，已有内容不覆盖。本仓库专门维护 Microsoft Edge 版本（MV3），Firefox 版本见 [blog-comment-autofill-firefox](https://github.com/Ficorcc/blog-comment-autofill-firefox)。
 
 ## 安装
 
